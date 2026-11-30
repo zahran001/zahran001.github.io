@@ -4191,7 +4191,7 @@ input, select, textarea {
 		grid-template-columns: repeat(2, 1fr);
 		align-items: start;
 		gap: 1.25em;
-		margin: 0 0 3em 0;
+		margin: 1.25em 0 3em 0;
 	}
 
 	.grad-item {
@@ -4211,22 +4211,13 @@ input, select, textarea {
 		height: auto;
 		object-fit: cover;
 		aspect-ratio: 3 / 4;
-		border-radius: 0.4em 0.4em 0 0;
+		border-radius: 0.4em;
 		transition: transform 0.4s ease;
 	}
 
 	.grad-item--wide img { aspect-ratio: 16 / 9; }
 
 	.grad-item:hover img { transform: scale(1.03); }
-
-	.grad-item figcaption {
-		padding: 0.8em 1em 0.9em;
-		font-size: 0.8em;
-		line-height: 1.5;
-		letter-spacing: 0.02em;
-		color: #777777;
-		text-align: left;
-	}
 
 	@media screen and (max-width: 736px) {
 		.grad-gallery {
